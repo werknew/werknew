@@ -63,3 +63,10 @@ Run against a sample log file (example fake_network.log included):
 
     source venv/bin/activate
     python3 insa_logtriage_mvp.py fake_network.log
+    
+Requirments
+
+    geoip2>=5.0.0
+    ipwhois>=1.1.0
+    pandas>=2.1.0
+
